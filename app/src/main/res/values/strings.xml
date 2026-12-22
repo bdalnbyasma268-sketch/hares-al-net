@@ -1,0 +1,143 @@
+<resources>
+    <string name="app_name">حارس النت</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_exceptions">المستثناة</string>
+    <string name="nav_history">السجل</string>
+
+    <!-- Header & Status -->
+    <string name="home_subtitle">مراقبة بيانات الهاتف والواي فاي معاً</string>
+    <string name="status_monitoring_active">المراقبة نشطة — الهاتف وواتساب ضمن الحد اليومي</string>
+    <string name="status_monitoring_warning">اقتربت من الحد اليومي (أكثر من 80%)</string>
+    <string name="status_firewall_blocked">انتهى حد الهاتف — واتساب يعمل ضمن حده المتبقي</string>
+    <string name="status_whatsapp_only_blocked">انتهى حد واتساب — تم إيقاف واتساب وباقي الهاتف يعمل</string>
+    <string name="status_all_blocked">انتهى حد الهاتف وواتساب — تم إيقاف الإنترنت بالكامل</string>
+    <string name="status_monitoring_off">المراقبة متوقفة حالياً</string>
+    <string name="status_paused_today">تم رفع الحظر مؤقتاً حتى منتصف الليل</string>
+
+    <!-- Usage Gauge & Cards -->
+    <string name="usage_today_label">استهلاك الهاتف اليوم</string>
+    <string name="usage_of_limit">من %1$s</string>
+    <string name="usage_remaining">المتبقي %1$s</string>
+    <string name="usage_exceeded">تم تجاوز الحد بـ %1$s</string>
+    <string name="usage_mobile_label">بيانات الهاتف</string>
+    <string name="usage_wifi_label">الواي فاي</string>
+    <string name="midnight_reset_countdown">التجديد التلقائي بعد %1$s (منتصف الليل)</string>
+    <string name="usage_source_accurate">قياس دقيق عبر نظام الهاتف</string>
+    <string name="usage_source_live">قياس فوري منذ تفعيل التطبيق</string>
+
+    <!-- WhatsApp Independent Quota Card -->
+    <string name="wa_card_title">الحد اليومي الخاص بواتساب</string>
+    <string name="wa_card_subtitle_enabled">يُحسب مستقلاً عن حد الهاتف، ويتوقف واتساب فور انتهائه</string>
+    <string name="wa_card_subtitle_disabled">واتساب مستثنى بدون حد يومي حالياً</string>
+    <string name="wa_status_running">واتساب يعمل • المتبقي %1$s</string>
+    <string name="wa_status_warning">اقترب واتساب من حده • المتبقي %1$s</string>
+    <string name="wa_status_blocked">تم إيقاف الإنترنت عن واتساب لانتهاء حده اليومي</string>
+    <string name="wa_status_paused">تم رفع حظر واتساب مؤقتاً حتى منتصف الليل</string>
+    <string name="wa_edit_limit_button">تعديل حد واتساب</string>
+    <string name="wa_unblock_button">رفع حظر واتساب مؤقتاً</string>
+    <string name="wa_resume_block_button">إعادة تطبيق حد واتساب</string>
+    <string name="dialog_wa_limit_title">الحد اليومي الخاص بواتساب</string>
+    <string name="dialog_wa_limit_subtitle">حد مستقل لواتساب (بيانات وواي فاي)؛ إذا انتهى حد الهاتف يكمل واتساب حتى يخلص حده، وإذا خلص حد واتساب يتوقف وحده</string>
+    <string name="error_invalid_wa_limit">أدخل قيمة صحيحة بين 5 ميجابايت و 100 جيجابايت</string>
+    <string name="preset_50mb">50 ميجا</string>
+    <string name="preset_100mb">100 ميجا</string>
+    <string name="preset_200mb">200 ميجا</string>
+    <string name="preset_600mb">600 ميجا</string>
+
+    <!-- Controls -->
+    <string name="toggle_monitoring_title">المراقبة التلقائية اليومية</string>
+    <string name="toggle_monitoring_desc">إدارة حد الهاتف وحد واتساب تلقائياً وإيقاف كل منهما فور انتهاء حصته</string>
+    <string name="daily_limit_title">الحد اليومي لكامل الهاتف</string>
+    <string name="edit_limit_button">تعديل الحد</string>
+    <string name="action_block_now">إيقاف الإنترنت الآن (عدا واتساب)</string>
+    <string name="action_unblock_now">رفع الحظر واستعادة الإنترنت</string>
+    <string name="action_resume_blocking">إعادة تفعيل الحظر</string>
+    <string name="action_refresh">تحديث الاستهلاك</string>
+
+    <!-- Edit Limit Dialog -->
+    <string name="dialog_limit_title">تحديد الحد اليومي للهاتف</string>
+    <string name="dialog_limit_subtitle">ينطبق على بيانات الهاتف والواي فاي معاً ويتجدد تلقائياً الساعة 12:00 ليلاً</string>
+    <string name="dialog_limit_input_label">القيمة المطلوبة</string>
+    <string name="unit_mb">ميجابايت</string>
+    <string name="unit_gb">جيجابايت</string>
+    <string name="preset_500mb">500 ميجا</string>
+    <string name="preset_1gb">1 جيجا</string>
+    <string name="preset_2gb">2 جيجا</string>
+    <string name="preset_3gb">3 جيجا</string>
+    <string name="preset_5gb">5 جيجا</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="error_invalid_limit">أدخل قيمة صحيحة بين 10 ميجابايت و 100 جيجابايت</string>
+
+    <!-- Permissions Setup -->
+    <string name="permissions_card_title">تجهيز الصلاحيات الأساسية</string>
+    <string name="permissions_card_desc">لتشغيل القياس الدقيق لكل من الهاتف وواتساب وقطع الإنترنت بدون روت</string>
+    <string name="perm_usage_title">صلاحية قياس الاستهلاك</string>
+    <string name="perm_usage_desc">ضرورية لحساب استهلاك الهاتف واستهلاك واتساب بشكل منفصل ودقيق</string>
+    <string name="perm_vpn_title">صلاحية جدار الحماية المحلي (VPN)</string>
+    <string name="perm_vpn_desc">لإيقاف الإنترنت عن الهاتف أو عن واتساب فقط حسب الحد المنتهي</string>
+    <string name="perm_notif_title">صلاحية الإشعارات</string>
+    <string name="perm_notif_desc">لإظهار الاستهلاك الحي وتنبيهك عند انتهاء حد الهاتف أو حد واتساب</string>
+    <string name="perm_grant_button">تفعيل</string>
+    <string name="perm_granted_badge">مفعلة</string>
+
+    <!-- Exceptions Screen -->
+    <string name="exceptions_title">التطبيقات المستثناة</string>
+    <string name="exceptions_subtitle">تستمر هذه التطبيقات بالاتصال بالإنترنت حتى بعد انتهاء حد الهاتف اليومي</string>
+    <string name="exceptions_whatsapp_banner_title">واتساب بحد يومي مستقل</string>
+    <string name="exceptions_whatsapp_banner_desc">عند تفعيل حد واتساب الخاص (%1$s)، يستمر واتساب بعد انتهاء حد الهاتف حتى ينتهي حده هو أيضاً ثم يتوقف تلقائياً.</string>
+    <string name="exceptions_whatsapp_banner_unlimited">حد واتساب الخاص متوقف حالياً، لذلك سيبقى واتساب متصلاً دائماً عند انتهاء حد الهاتف.</string>
+    <string name="exceptions_search_hint">ابحث عن تطبيق لاستثنائه…</string>
+    <string name="exceptions_always_allowed">مسموح دائماً</string>
+    <string name="exceptions_wa_quota_badge">بحد مستقل (%1$s)</string>
+    <string name="exceptions_allowed_badge">مستثنى</string>
+    <string name="exceptions_blocked_on_limit">يتوقف عند الحد</string>
+    <string name="exceptions_count_summary">%1$d تطبيق مستثنى من حظر الهاتف</string>
+    <string name="exceptions_empty_search">لا توجد تطبيقات مطابقة لبحثك</string>
+    <string name="whatsapp_default_name">واتساب (WhatsApp)</string>
+    <string name="whatsapp_business_name">واتساب للأعمال (WhatsApp Business)</string>
+
+    <!-- History Screen -->
+    <string name="history_title">سجل الاستهلاك</string>
+    <string name="history_subtitle">استهلاك آخر 7 أيام وأكثر التطبيقات استخداماً اليوم</string>
+    <string name="history_chart_title">الاستهلاك اليومي (آخر 7 أيام)</string>
+    <string name="history_top_apps_title">أكثر التطبيقات استهلاكاً اليوم</string>
+    <string name="history_top_apps_need_perm">فعّل صلاحية قياس الاستهلاك لعرض تفاصيل كل تطبيق بدقة</string>
+    <string name="history_empty_title">لا يوجد سجل سابق بعد</string>
+    <string name="history_empty_desc">سيتم حفظ ملخص استهلاكك يومياً هنا تلقائياً عند منتصف الليل.</string>
+    <string name="history_blocked_chip">تم تفعيل الحظر</string>
+    <string name="history_within_limit_chip">ضمن الحد</string>
+    <string name="history_today_tag">اليوم</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_monitor_name">مراقبة استهلاك الإنترنت</string>
+    <string name="notif_channel_monitor_desc">إشعار دائم يعرض استهلاك الهاتف وواتساب وحالة جدار الحماية</string>
+    <string name="notif_channel_alert_name">تنبيهات الحد اليومي</string>
+    <string name="notif_channel_alert_desc">تنبيه عند بلوغ 80% وعند إيقاف الإنترنت عن الهاتف أو واتساب</string>
+    <string name="notif_monitor_title_active">حارس النت — المراقبة نشطة</string>
+    <string name="notif_monitor_title_blocked">انتهى حد الهاتف — واتساب يعمل ضمن حده</string>
+    <string name="notif_monitor_title_wa_blocked">انتهى حد واتساب — تم إيقاف واتساب فقط</string>
+    <string name="notif_monitor_title_all_blocked">انتهى حد الهاتف وواتساب — الإنترنت متوقف</string>
+    <string name="notif_monitor_body">الهاتف: %1$s / %2$s</string>
+    <string name="notif_monitor_body_with_wa">الهاتف: %1$s / %2$s • واتساب: %3$s / %4$s</string>
+    <string name="notif_warning_title">تنبيه: استهلكت 80% من حد الهاتف اليومي</string>
+    <string name="notif_warning_body">المتبقي %1$s قبل إيقاف الإنترنت عن باقي التطبيقات.</string>
+    <string name="notif_blocked_title">انتهى الحد اليومي للهاتف</string>
+    <string name="notif_blocked_body">تم إيقاف الإنترنت عن التطبيقات؛ وسيكمل واتساب ضمن حده المتبقي فقط.</string>
+    <string name="notif_wa_blocked_title">انتهى الحد اليومي لواتساب</string>
+    <string name="notif_wa_blocked_body">تم إيقاف الإنترنت عن واتساب لاستهلاك حصته اليومية، وباقي التطبيقات تعمل حسب حد الهاتف.</string>
+    <string name="notif_all_blocked_title">انتهى حد الهاتف وحد واتساب معاً</string>
+    <string name="notif_all_blocked_body">تم إيقاف الإنترنت عن جميع التطبيقات بما فيها واتساب حتى منتصف الليل.</string>
+    <string name="notif_action_unblock">رفع الحظر مؤقتاً</string>
+    <string name="notif_reset_title">تم تجديد الحدود اليومية</string>
+    <string name="notif_reset_body">بداية يوم جديد: تم تصفير حد الهاتف وحد واتساب وإعادة الإنترنت للجميع.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_app_shield">أيقونة درع حارس النت</string>
+    <string name="cd_whatsapp_badge">شارة استثناء واتساب</string>
+    <string name="cd_empty_history">رسم توضيحي لسجل الاستهلاك</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_refresh_usage">تحديث قراءة الاستهلاك</string>
+</resources>
